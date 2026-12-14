@@ -3,6 +3,7 @@
   "description": "Règles de mises à jour communes Ergalo",
   "extends": ["config:recommended", ":pinDevDependencies", "docker:pinDigests"],
   "timezone": "Europe/Paris",
+  "minimumReleaseAge": "7 days",
   "labels": ["dépendances"],
   "prHourlyLimit": 4,
   "prConcurrentLimit": 10,
@@ -15,6 +16,7 @@
     "enabled": true,
     "labels": ["sécurité"],
     "schedule": ["at any time"],
+    "minimumReleaseAge": null,
     "automerge": true
   },
   "osvVulnerabilityAlerts": true,
